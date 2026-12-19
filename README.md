@@ -2,21 +2,27 @@
 
 > **Adults only (18+).** A curated, text-only index of uncensored AI image, video and chat tools for adult creative work. No explicit media is hosted in this repository. Last updated: December 2026.
 
+**Ranked comparisons by category:** [aicompanionexplorer.com](https://aicompanionexplorer.com/?source=github-awesome-nsfw-ai-generators-intro)
+
 ## Quick picks: hosted platforms
 
 | # | Platform | Best for | Documented pricing | Links |
 |---|---|---|---|---|
-| 1 | **Candy AI** | Companion chat with image and video generation in one subscription | 13.99 USD/month reference price; 12-month plan at 3.99 USD/month (billed 47.88 USD) | [Visit Candy AI](https://a.vlmai-5.com/9b0530f1-2ba3-40b0-ae0c-e16d4599d444?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://top-ai-nsfw.pages.dev/candy-ai-review?source=github-awesome-nsfw-ai-generators-reviewtop) |
-| 2 | **OurDream AI** | Image and video generation with a published per-action price sheet | 19.99 USD per 1,000 dreamcoins monthly; annual plan 9.99 USD/month | [Visit OurDream AI](https://a.vlmai-5.com/01ea4725-6ca6-4b01-bc24-019024d5c129?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://top-ai-nsfw.pages.dev/ourdream-ai-review?source=github-awesome-nsfw-ai-generators-reviewtop) |
-| 3 | **Joi AI** | Image gallery workflow with a privacy toggle | 6 lifetime images without a paid plan, then Neurons | [Visit Joi AI](https://a.vlmai-5.com/413b8b86-b5b2-4718-9c9f-8fa824d48573?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://top-ai-nsfw.pages.dev/joi-com-review?source=github-awesome-nsfw-ai-generators-reviewtop) |
+| 1 | **Candy AI** | Companion chat with image and video generation in one subscription | 13.99 USD/month reference price; 12-month plan at 3.99 USD/month (billed 47.88 USD) | [Visit Candy AI](https://a.vlmai-5.com/9b0530f1-2ba3-40b0-ae0c-e16d4599d444?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://aicompanionexplorer.com/tool/candy-ai/?source=github-awesome-nsfw-ai-generators-reviewtop) |
+| 2 | **OurDream AI** | Image and video generation with a published per-action price sheet | 19.99 USD per 1,000 dreamcoins monthly; annual plan 9.99 USD/month | [Visit OurDream AI](https://a.vlmai-5.com/01ea4725-6ca6-4b01-bc24-019024d5c129?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://aicompanionexplorer.com/tool/ourdream-ai/?source=github-awesome-nsfw-ai-generators-reviewtop) |
+| 3 | **Joi AI** | Image gallery workflow with a privacy toggle | 6 lifetime images without a paid plan, then Neurons | [Visit Joi AI](https://a.vlmai-5.com/413b8b86-b5b2-4718-9c9f-8fa824d48573?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Review](https://aicompanionexplorer.com/tool/joi-ai/?source=github-awesome-nsfw-ai-generators-reviewtop) |
 
-Full side-by-side comparison of every platform: [top-ai-nsfw comparison](https://top-ai-nsfw.pages.dev/?source=github-awesome-nsfw-ai-generators-reviewtop)
+Full side-by-side comparison of every platform: **[AI Companion Explorer](https://aicompanionexplorer.com/?source=github-awesome-nsfw-ai-generators-reviewtop)**
 
 *Disclosure: the "Visit" links above are affiliate links. Rankings reflect documented features and pricing, not payment.*
 
 ## Contents
 
 - [Hosted platforms](#hosted-platforms)
+- [AI hentai and anime generators](#ai-hentai-and-anime-generators)
+- [AI porn image generators](#ai-porn-image-generators)
+- [NSFW AI video generators](#nsfw-ai-video-generators)
+- [NSFW AI chat and AI girlfriend apps](#nsfw-ai-chat-and-ai-girlfriend-apps)
 - [Local image generation stack](#local-image-generation-stack)
 - [Local video generation stack](#local-video-generation-stack)
 - [Local chat and roleplay stack](#local-chat-and-roleplay-stack)
@@ -34,7 +40,7 @@ Hosted platforms run the models on their own GPUs. You trade control over checkp
 - **Pricing structure:** one reference price of 13.99 USD/month and three plan cards: 12 months at 3.99 USD/month (billed 47.88 USD), 3 months at 8.99 USD/month (billed 26.97 USD), 1 month at 9.99 USD for the first month, then 13.99 USD.
 - **Included on every plan:** custom companion creation, image generation, video generation, unlimited text messages and 100 tokens per month.
 - **Privacy paperwork:** the clearest of the hosted options, with GDPR, UK GDPR and CCPA coverage documented.
-- **Links:** [Visit Candy AI](https://a.vlmai-5.com/9b0530f1-2ba3-40b0-ae0c-e16d4599d444?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Candy AI review](https://top-ai-nsfw.pages.dev/candy-ai-review?source=github-awesome-nsfw-ai-generators-reviewbottom)
+- **Links:** [Visit Candy AI](https://a.vlmai-5.com/9b0530f1-2ba3-40b0-ae0c-e16d4599d444?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Candy AI review](https://aicompanionexplorer.com/tool/candy-ai/?source=github-awesome-nsfw-ai-generators-reviewbottom)
 
 ### 2. OurDream AI
 
@@ -42,13 +48,45 @@ Hosted platforms run the models on their own GPUs. You trade control over checkp
 - **Pricing structure:** 19.99 USD buys 1,000 dreamcoins on monthly billing; the annual plan is 9.99 USD/month, billed as 119.88 USD per year, with 2,000 dreamcoins upfront.
 - **Per-action costs (published):** 5 dreamcoins for an in-chat image, 100 dreamcoins per 5 seconds of video, clips capped at 60 seconds. Chat messages cost 0 dreamcoins on a subscription.
 - **Why it ranks here:** the most transparent per-action price sheet of any hosted generator on this list.
-- **Links:** [Visit OurDream AI](https://a.vlmai-5.com/01ea4725-6ca6-4b01-bc24-019024d5c129?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [OurDream AI review](https://top-ai-nsfw.pages.dev/ourdream-ai-review?source=github-awesome-nsfw-ai-generators-reviewbottom)
+- **Links:** [Visit OurDream AI](https://a.vlmai-5.com/01ea4725-6ca6-4b01-bc24-019024d5c129?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [OurDream AI review](https://aicompanionexplorer.com/tool/ourdream-ai/?source=github-awesome-nsfw-ai-generators-reviewbottom)
 
 ### 3. Joi AI
 
 - **What it is:** image generation with a gallery screen and a per-item privacy toggle.
 - **Pricing structure:** accounts without a paid plan get 6 images for the lifetime of the account, each kept for 7 days. Further images run on a currency called Neurons; Neuron rates and paid plan prices are not documented.
-- **Links:** [Visit Joi AI](https://a.vlmai-5.com/413b8b86-b5b2-4718-9c9f-8fa824d48573?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Joi AI review](https://top-ai-nsfw.pages.dev/joi-com-review?source=github-awesome-nsfw-ai-generators-reviewbottom)
+- **Links:** [Visit Joi AI](https://a.vlmai-5.com/413b8b86-b5b2-4718-9c9f-8fa824d48573?aff_id=387656&aff_sub5=SF_006OG00000KV57x&source=github-awesome-nsfw-ai-generators-cardbtn) · [Joi AI review](https://aicompanionexplorer.com/tool/joi-ai/?source=github-awesome-nsfw-ai-generators-reviewbottom)
+
+## AI hentai and anime generators
+
+Anime and hentai output depends more on the model than on the platform: anime-trained checkpoints handle line art, flat shading and stylized proportions that photographic models get wrong.
+
+- **Hosted route:** dedicated anime generators skip checkpoint management entirely. The [AI hentai generator ranking](https://aicompanionexplorer.com/category/hentai/?source=github-awesome-nsfw-ai-generators-cat-hentai) compares Promptchan and AI Hentai Generator side by side.
+- **Local route:** run anime-style SDXL checkpoints from Hugging Face or Civitai inside [ComfyUI](https://github.com/Comfy-Org/ComfyUI) or [Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge). LoRAs add a specific art style or an original character design.
+- **Rule for this section:** original, adult characters only. No fan art of characters presented as minors.
+
+## AI porn image generators
+
+| Need | Hosted option | Local option |
+|---|---|---|
+| Images inside a companion chat | Candy AI, OurDream AI | SillyTavern with an image backend |
+| Gallery workflow with privacy toggle | Joi AI | InvokeAI canvas |
+| Full checkpoint and sampler control | n/a | ComfyUI, Forge |
+
+Ranked list of hosted image generators: [AI porn image generators compared](https://aicompanionexplorer.com/category/image-generator/?source=github-awesome-nsfw-ai-generators-cat-image).
+
+## NSFW AI video generators
+
+- **Hosted:** OurDream AI publishes a per-action price sheet (100 dreamcoins per 5 seconds of video, clips capped at 60 seconds). Candy AI includes video generation on every plan.
+- **Local:** [Wan 2.2](https://github.com/Wan-Video/Wan2.2), [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) and [LTX-Video](https://github.com/Lightricks/LTX-Video), usually run through ComfyUI. Expect long render times on consumer GPUs.
+
+Ranked list of hosted video generators: [AI porn video generators compared](https://aicompanionexplorer.com/category/video-generator/?source=github-awesome-nsfw-ai-generators-cat-video).
+
+## NSFW AI chat and AI girlfriend apps
+
+- **Hosted:** Candy AI bundles unlimited text messages, custom companion creation, images and video in one subscription. OurDream AI chat messages cost 0 dreamcoins on a subscription.
+- **Local:** [SillyTavern](https://github.com/SillyTavern/SillyTavern) as the front end, with [KoboldCpp](https://github.com/LostRuins/koboldcpp) or [Ollama](https://github.com/ollama/ollama) as the backend. Character cards and lorebooks replace the built-in memory of hosted apps.
+
+Ranked lists: [NSFW AI chatbots compared](https://aicompanionexplorer.com/category/nsfw-chat/?source=github-awesome-nsfw-ai-generators-cat-chat) · [AI girlfriend apps compared](https://aicompanionexplorer.com/category/ai-girlfriend/?source=github-awesome-nsfw-ai-generators-cat-girlfriend).
 
 ## Local image generation stack
 
